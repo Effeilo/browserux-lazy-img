@@ -11,7 +11,7 @@
 BrowserUX Lazy Img makes it easy to implement a sleek, efficient, and fully autonomous lazy-loading system for images. It combines native browser features like `loading="lazy"` with the `IntersectionObserver` API to intelligently trigger image loading as soon as they enter the viewport.
 
 - [Project website](https://browserux.com/lazy-img/)
-- [Demo](https://browseruxcss.com/lazy-img/demo/)
+- [Demo](https://browserux.com/lazy-img/demo/)
 - [Documentation](./docs/index.md)
 - [Changelog](./CHANGELOG.md)
 
