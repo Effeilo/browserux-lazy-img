@@ -24,11 +24,11 @@ et respecte le [Semantic Versioning (SemVer)](https://semver.org/).
 
 ### 🐛 Corrections de bugs
 
-- Correction du fallback d'erreur qui ne s'affichait pas en mode `no-shadow` — la requête DOM dans `onerror` était codée en dur sur `this.shadowRoot`, elle utilise désormais correctement la référence `root` résolue (shadow ou light DOM)
+- Correction du fallback d'erreur qui ne s'affichait pas en mode `no-shadow`, la requête DOM dans `onerror` était codée en dur sur `this.shadowRoot`, elle utilise désormais correctement la référence `root` résolue (shadow ou light DOM)
 
 ### 🔧 Build
 
-- Correction du script build dans `package.json` : `"build": "tsc"` remplacé par `"build": "rollup -c"` — les fichiers dist (ESM, UMD, minifié) sont générés par Rollup et non par le compilateur TypeScript seul
+- Correction du script build dans `package.json` : `"build": "tsc"` remplacé par `"build": "rollup -c"`, les fichiers dist (ESM, UMD, minifié) sont générés par Rollup et non par le compilateur TypeScript seul
 - Correction du nom de la variable globale UMD dans `rollup.config.mjs` : `BrowserUXPWAUI` remplacé par `BrowserUXLazyImg`
 - Déplacement de tous les outils de build (`rollup`, `typescript`, plugins) de `dependencies` vers `devDependencies`
 
